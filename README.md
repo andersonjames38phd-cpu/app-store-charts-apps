@@ -152,7 +152,7 @@ for app in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 - Run the same input on a schedule and compare `rank` to see who is climbing.
 - `developerWebsite` is the seller's own site. Pair it with an enrichment actor for contacts.
-- Apple's 100-app chart sometimes times out. The actor then falls back to a smaller list instead of failing.
+- Apple's chart feed is sometimes slow. The actor retries, and uses Apple's older feed for free charts. If a chart still comes back short, the run status tells you which one.
 
 ---
 
